@@ -1,0 +1,9 @@
+.pio/
+.pioenvs/
+.vscode/
+build/
+*.bin
+*.elf
+*.map
+.DS_Store
+Thumbs.db
